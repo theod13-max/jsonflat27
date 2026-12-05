@@ -10,3 +10,4 @@ for f in (p.rglob('*') if p.is_dir() else [p]):
         except Exception:
             pass
 print(n)
+# off by one? check later
